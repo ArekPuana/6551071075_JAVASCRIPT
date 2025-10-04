@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Thao tác với đối tượng User</title>
+</head>
+<body>
+  <h2><code>User</code> và thao tác bằng JavaScript</h2>
+
+  <div style="display:flex; gap:20px;">
+    <div>
+      <!-- a) In thong tin ban dau -->
+      <p>a) Thông tin ban đầu:</p>
+      <input type="text" id="input-name" value="Max" placeholder="Nhap ten">
+      <input type="number" id="input-age" value="20" placeholder="Nhap tuoi">
+      <button id="btn-a">In ra</button>
+
+      <!-- b) Them surname -->
+      <p>b) Thêm Surname:</p>
+      <input type="text" id="input-surname" value="Lee" placeholder="Nhap ten dem">
+      <button id="btn-b">In ra</button>
+
+      <!-- c) Thay doi tuoi -->
+      <p>c) Thay đổi tuổi:</p>
+      <input type="number" id="input-age-new" value="30" placeholder="Nhap tuoi muon thay doi">
+      <button id="btn-c">In ra</button>
+
+      <!-- Reset -->
+      <p>d) Reset:</p>
+      <button id="btn-reset">Reset</button>
+    </div>
+
+    <!-- In ket qua -->
+    <div style="flex:1;">
+      <p>Kết quả:</p>
+      <pre id="output"></pre>
+    </div>
+  </div>
+
+  <script src="Scripts/c15.js"></script>
+</body>
+</html>
